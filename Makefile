@@ -42,3 +42,7 @@ push-prod:
 
 pull-prod:
 	$(PIP) install --upgrade $(PKG)
+
+
+.PHONY: db
+db: ; @cat -- README.md
